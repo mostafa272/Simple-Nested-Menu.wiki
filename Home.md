@@ -13,7 +13,7 @@ To use this plugin, after activation of the plugin, you have to place [simple_ne
 
 To vote or write a review for this plugin, please see following link:                                        
                                           
-https://wordpress.org/plugins/simple-nested-portfolio/                       
+https://wordpress.org/plugins/simple-nested-menu/                       
 
 
 ## Donate to support us                                     
