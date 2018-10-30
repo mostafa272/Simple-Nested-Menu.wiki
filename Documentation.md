@@ -24,7 +24,9 @@ To use this plugin, after activation of the plugin, you have to place [simple_ne
 
  **Step#1)** Go to menu management section (in admin panel) and create your menu. Remember the name of menu.
 
- **Step2)** Place [simple_nested_menu] shortcode in a post or any other proper place. Set the name or ID attribute. (e.g:[simple_nested_menu name="test menu"] )
+ **Step#2)** Place [simple_nested_menu] shortcode in a post or any other proper place. Set the name or ID attribute. (e.g:[simple_nested_menu name="test menu"] )
 
- That's it!                                    
+ That's it!                                 
+                                 
+                                                  
 ![](https://github.com/mostafa272/Simple-Nested-Menu/blob/master/screenshot-1.png)
